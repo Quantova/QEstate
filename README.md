@@ -26,6 +26,10 @@ npm install @quantovainc/qestate
 1. It does not show that the stated ownership is lawful. It shows only that the registrar stated it and that the statement existed unchanged at a point in time.
 2. It does not identify a natural or legal person. The signer is a chain address, and linking an address to a registrar, proprietor or creditor is a separate attestation.
 
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+
 ## License
 
 Apache-2.0 OR MIT
